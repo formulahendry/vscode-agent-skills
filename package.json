@@ -179,6 +179,12 @@
               "branch": "main"
             },
             {
+              "owner": "healthvietnam",
+              "repo": "healthvietnam.com",
+              "path": "skills",
+              "branch": "main"
+            },
+            {
               "owner": "formulahendry",
               "repo": "agent-skill-code-runner",
               "path": ".github/skills/code-runner",
